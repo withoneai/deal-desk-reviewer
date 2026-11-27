@@ -1,0 +1,8 @@
+{
+  "model": "claude-opus-5-5",
+  "recorded_at": "2026-11-27",
+  "input_tokens": 5034,
+  "output_tokens": 2328,
+  "cost_usd": 0.0667,
+  "note": "One real Claude call on the exact prompt src/judge.ts builds for the recorded deals. npm start replays it when no ANTHROPIC_API_KEY is set."
+}

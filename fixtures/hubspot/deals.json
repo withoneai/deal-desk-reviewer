@@ -1,0 +1,200 @@
+{
+  "results": [
+    {
+      "id": "2001",
+      "properties": {
+        "dealname": "Brookfield Dental Group",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-04T17:00:00.000Z",
+        "hubspot_owner_id": "71001",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2002",
+      "properties": {
+        "dealname": "Hollis & Grange",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-11T17:00:00.000Z",
+        "hubspot_owner_id": "71002",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2003",
+      "properties": {
+        "dealname": "Quarry Lane Logistics",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-18T17:00:00.000Z",
+        "hubspot_owner_id": "71003",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "24",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2004",
+      "properties": {
+        "dealname": "Ostrander Health",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-15T17:00:00.000Z",
+        "hubspot_owner_id": "71001",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": "Asked for the two-year rate on a one-year term. Their procurement will not sign past 12 months this budget cycle."
+      }
+    },
+    {
+      "id": "2005",
+      "properties": {
+        "dealname": "Calder Freight",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-31T17:00:00.000Z",
+        "hubspot_owner_id": "71004",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "36",
+        "special_terms": "Board-level deal, they want the logo case study in return."
+      }
+    },
+    {
+      "id": "2006",
+      "properties": {
+        "dealname": "Wexford Labs",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-09T17:00:00.000Z",
+        "hubspot_owner_id": "71002",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2007",
+      "properties": {
+        "dealname": "Pinecrest County Schools",
+        "dealstage": "contractsent",
+        "closedate": "2027-01-15T17:00:00.000Z",
+        "hubspot_owner_id": "71003",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 90",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": "Public school district. The board approves purchase orders once a month, and Net 90 is written into their procurement rules."
+      }
+    },
+    {
+      "id": "2008",
+      "properties": {
+        "dealname": "Alder & Finch",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-20T17:00:00.000Z",
+        "hubspot_owner_id": "71004",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Quarterly",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2009",
+      "properties": {
+        "dealname": "Saltmarsh Media",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-12T17:00:00.000Z",
+        "hubspot_owner_id": "71001",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "15",
+        "special_terms": "15-month term invoiced as 12 months: the first 3 months are free while they migrate off their old tool."
+      }
+    },
+    {
+      "id": "2010",
+      "properties": {
+        "dealname": "Brightwater Insurance",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-22T17:00:00.000Z",
+        "hubspot_owner_id": "71002",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": "Their counsel redlined our liability cap to unlimited for data breach claims, and wants termination for convenience after month 6."
+      }
+    },
+    {
+      "id": "2011",
+      "properties": {
+        "dealname": "Kestrel Robotics",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-10T17:00:00.000Z",
+        "hubspot_owner_id": "71003",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": "Competitive displacement: replacing their current product analytics vendor, whose renewal quote in the deal notes is $36,500 a year."
+      }
+    },
+    {
+      "id": "2012",
+      "properties": {
+        "dealname": "Marlowe Retail Group",
+        "dealstage": "decisionmakerboughtin",
+        "closedate": "2026-12-19T17:00:00.000Z",
+        "hubspot_owner_id": "71004",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": "Renewal price locked at this year's rate for the first three renewals."
+      }
+    },
+    {
+      "id": "2013",
+      "properties": {
+        "dealname": "Juniper Street Bakeries",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-08T17:00:00.000Z",
+        "hubspot_owner_id": "71001",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    },
+    {
+      "id": "2014",
+      "properties": {
+        "dealname": "Tamarack Credit Union",
+        "dealstage": "contractsent",
+        "closedate": "2026-12-17T17:00:00.000Z",
+        "hubspot_owner_id": "71002",
+        "hs_lastmodifieddate": "2026-11-25T16:20:00.000Z",
+        "payment_terms": "Net 30",
+        "billing_frequency": "Annual upfront",
+        "contract_term_months": "12",
+        "special_terms": null
+      }
+    }
+  ]
+}

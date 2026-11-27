@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "71001",
+      "firstName": "Marcus",
+      "lastName": "Bell",
+      "email": "marcus@fernhill.example"
+    },
+    {
+      "id": "71002",
+      "firstName": "Priya",
+      "lastName": "Shah",
+      "email": "priya@fernhill.example"
+    },
+    {
+      "id": "71003",
+      "firstName": "Dana",
+      "lastName": "Okafor",
+      "email": "dana@fernhill.example"
+    },
+    {
+      "id": "71004",
+      "firstName": "Leo",
+      "lastName": "Brandt",
+      "email": "leo@fernhill.example"
+    }
+  ]
+}

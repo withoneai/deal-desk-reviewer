@@ -1,0 +1,84 @@
+{
+  "decisions": [
+    {
+      "dealId": "2003",
+      "verdict": "within_policy",
+      "approver": null,
+      "reason": "18% off list ($48,216 against $58,800) on a 24-month term billed annually upfront, which the policy allows up to 20% without approval.",
+      "ask": null,
+      "counter": null
+    },
+    {
+      "dealId": "2004",
+      "verdict": "needs_approval",
+      "approver": "Sales manager",
+      "reason": "18% off list ($39,360 against $48,000) on a 12-month term. The up-to-20% exception requires 24 months or more paid annually upfront, and the customer will only sign 12 months, so the discount falls in the 10% to 20% Sales manager band.",
+      "ask": "Approve an 18% subscription discount on a 12-month, annual upfront term.",
+      "counter": "Offer up to 10% off list on the 12-month term, which is within rep authority, or 18% if they can sign 24 months paid annually upfront in a later cycle."
+    },
+    {
+      "dealId": "2006",
+      "verdict": "needs_approval",
+      "approver": "VP Customer Success",
+      "reason": "The $9,000 implementation package is waived entirely (100% off), which requires the VP Customer Success to staff it for free. The 5% subscription discount is within rep authority.",
+      "ask": "Approve waiving the $9,000 implementation package entirely and staffing it at no charge.",
+      "counter": null
+    },
+    {
+      "dealId": "2007",
+      "verdict": "needs_approval",
+      "approver": "Controller",
+      "reason": "Public school district at list price ($51,600) asking for Net 90. Public sector gets Net 60 without approval, but anything longer than Net 60 needs the Controller.",
+      "ask": "Approve Net 90 payment terms for a public school district whose procurement rules require Net 90.",
+      "counter": "Net 60, which is within policy for public sector customers."
+    },
+    {
+      "dealId": "2008",
+      "verdict": "needs_approval",
+      "approver": "Controller",
+      "reason": "Quarterly billing on $73,200 ACV clears the $60,000 threshold, but the subscription lines are at list ($30,000 and $720 per seat) with no 3% uplift, so it needs the Controller.",
+      "ask": "Approve quarterly billing without the 3% uplift on the subscription lines.",
+      "counter": "Quarterly billing with a 3% uplift on every subscription line (Platform $30,900, Analyst seat $741.60), which is within policy, or stay on annual upfront billing."
+    },
+    {
+      "dealId": "2009",
+      "verdict": "needs_approval",
+      "approver": "Sales manager",
+      "reason": "3 free months on a 15-month term is 3 / 15 = 20% off, routed as a 20% discount. The term is under 24 months, so no exception applies and it falls in the 10% to 20% Sales manager band.",
+      "ask": "Approve 3 free months on a 15-month term (20% effective discount).",
+      "counter": "One free month on the 15-month term (1 / 15 = 6.7%), which is within rep authority."
+    },
+    {
+      "dealId": "2010",
+      "verdict": "needs_approval",
+      "approver": "Legal",
+      "reason": "Customer counsel redlined the liability cap to unlimited for data breach claims and wants termination for convenience after month 6. Both require Legal before the quote goes out.",
+      "ask": "Approve or redline the unlimited data breach liability and the termination for convenience after month 6.",
+      "counter": null
+    },
+    {
+      "dealId": "2011",
+      "verdict": "within_policy",
+      "approver": null,
+      "reason": "12% off list ($39,072 against $44,400) on a competitive displacement with the incumbent's renewal price ($36,500 a year) recorded in the deal, within the 15% exception.",
+      "ask": null,
+      "counter": null
+    },
+    {
+      "dealId": "2012",
+      "verdict": "needs_approval",
+      "approver": "VP Sales",
+      "reason": "The 10% discount ($49,680 against $55,200) is within rep authority, but the renewal price is locked at this year's rate for the first three renewals, which is past the first renewal and needs the VP Sales.",
+      "ask": "Approve locking the renewal price at this year's rate for the first three renewals.",
+      "counter": "A cap on the renewal price increase of up to 5% a year, which is within policy."
+    },
+    {
+      "dealId": "2013",
+      "verdict": "within_policy",
+      "approver": null,
+      "reason": "Analyst seat typed at $600 against $720 list (16.7% off that line), but the total discount on the deal is 5.4% ($42,000 against $44,400), within rep authority.",
+      "ask": "Re-enter the Analyst seat at the $720 list price with a 16.7% discount in the discount field so it prints on the quote.",
+      "counter": null
+    }
+  ]
+}

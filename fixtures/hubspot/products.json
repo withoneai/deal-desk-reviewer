@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "id": "101",
+      "properties": {
+        "name": "Fernhill Platform",
+        "price": "30000",
+        "recurringbillingfrequency": "annually"
+      }
+    },
+    {
+      "id": "102",
+      "properties": {
+        "name": "Analyst seat",
+        "price": "720",
+        "recurringbillingfrequency": "annually"
+      }
+    },
+    {
+      "id": "103",
+      "properties": {
+        "name": "Implementation package",
+        "price": "9000",
+        "recurringbillingfrequency": null
+      }
+    },
+    {
+      "id": "104",
+      "properties": {
+        "name": "Premium support",
+        "price": "6000",
+        "recurringbillingfrequency": "annually"
+      }
+    }
+  ]
+}
